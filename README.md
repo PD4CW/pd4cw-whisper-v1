@@ -18,15 +18,17 @@ A self-designed field recorder by **PD4CW**: a small board that you hide in a fo
 ## Design in short
 - Board 46 × 72 mm, 4 layers, almost fully assembled by JLCPCB.
 - Seeed XIAO nRF52840 as the processor, TI TAA5212 audio ADC.
-- PUI AOM-5024L-HD-R electret capsules (EM272 fits too) in recessed mounts on the board edge, or on a cable.
+- PUI AOM-5024L-HD-R electret capsules (EM272 fits too): left and right in recessed slots in the board edge, the mono capsule facing forward in the middle, or all three on a cable.
 - IP2312U charger on USB-C, TPS7A20 low-noise LDO, INA228 current monitor, RV-3028 real-time clock, push-push microSD.
 - Own firmware: FLAC encoder, schedules, watchdog and deep sleep when the battery is empty.
 - Measured, not guessed: current per mode with the on-board monitor, noise spectra of every mode, and overnight tests on four boards.
 
-![Board top](docs/board-top.png)
+| | |
+|---|---|
+| ![Board top](docs/board-top.png) | ![Board bottom](docs/board-bottom.png) |
 
 ## Status (December 2026)
-Built and in use: four boards run the field firmware. Everything learned from v1 went into [Whisper rev3](https://github.com/PD4CW/pd4cw-whisper-rev3).
+Built and in use: four boards run the field firmware. Everything learned from v1 went into [Whisper v3](https://github.com/PD4CW/pd4cw-whisper-v3).
 
 ---
 *Private project by PD4CW.*
