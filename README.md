@@ -31,4 +31,4 @@ A self-designed field recorder by **PD4CW**: a small board that you hide in a fo
 Built and in use: four boards run the field firmware. Everything learned from v1 went into [Whisper v3](https://github.com/PD4CW/pd4cw-whisper-v3).
 
 ---
-*Private project by PD4CW.*
+*Project by PD4CW.*
