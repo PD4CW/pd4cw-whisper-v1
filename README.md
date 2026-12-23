@@ -1,6 +1,6 @@
 # Whisper v1 — long-term nature sound recorder
 
-A self-designed field recorder by **PD4CW**: a small board that you hide in a forest and leave for weeks. It records birds, wind and the night in mono or stereo, straight to a microSD card, on a single Li-ion cell.
+A self-designed field recorder by **PD4CW**: a small board that you hide in a forest and leave for weeks. It records birds, soundscapes and the night in mono or stereo, straight to a microSD card, on a single Li-ion cell.
 
 ![Whisper v1](docs/board-angle.png)
 
